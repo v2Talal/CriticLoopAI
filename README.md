@@ -274,16 +274,18 @@ python main.py "Write a product launch email for a new SaaS tool that helps team
 
 ## Installation
 
-**Requirements:** Python 3.8+
+**Requirements:** Python 3.9+
 
 ```bash
+git clone https://github.com/v2Talal/CriticLoopAI.git
 cd CriticLoopAI
 pip install -r requirements.txt
 ```
 
 Dependencies:
 - `httpx` (>=0.27.0) — async HTTP client for API calls
-- `rich` (>=13.0.0) — optional, for better output formatting
+- `pytest` (>=7.0.0) — testing framework
+- `pytest-asyncio` (>=0.21.0) — async test support
 
 No API keys needed for local providers (Ollama, LM Studio, vLLM).
 
